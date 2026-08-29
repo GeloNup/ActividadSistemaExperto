@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "60ed1417dc881feb",
+    "type": "split",
+    "children": [
+      {
+        "id": "4cf68ba42f9e2f2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b7ca540d4779a914",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "actividad01/ActividadPaginaWeb.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "ActividadPaginaWeb"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "000eaa08f901c181",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5234acca9efd834",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4173a1dac7e0e497",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "42698dd4cedb18ee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "a3495c011fdd74c7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "46a46b9bb0ceeced",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c07403af5aedd35",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "48762a3bad2a9cee",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "actividad01/ActividadPaginaWeb.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "6d7d17e3b60b67f3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "actividad01/ActividadPaginaWeb.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "6a0c835574aeb151",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a426e681d0955f92",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "fbe3391562d5aa51",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "actividad01/ActividadPaginaWeb.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "b7ca540d4779a914",
+  "lastOpenFiles": [
+    "actividad01/Sistemas_Expertos 1 (1).pdf",
+    "actividad01/ResumenDocumentos.md",
+    "actividad01/Detalles Actividad.md",
+    "actividad01/Guión Video.md",
+    "actividad01/ActividadPaginaWeb.pdf",
+    "actividad01/articulo.tex"
+  ]
+}

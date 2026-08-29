@@ -1,0 +1,474 @@
+
+\documentclass[runningheads]{llncs}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+
+\begin{document}
+
+\title{Estado del Arte de la Inteligencia Artificial}
+
+\titlerunning{Estado del Arte de la Inteligencia Artificial}
+
+
+\author{
+Angel Emilio Martinez Camacho\inst{1}\\
+\textbf{Matrícula: 194043}
+\and
+Mariana Maynez Jacinto\inst{1}\\
+\textbf{Matrícula: 191535}
+\and
+Axel Eduardo Morales Rocha\inst{1}\\
+\textbf{Matrícula: 191206}
+}
+
+\authorrunning{A. E. Martinez Camacho, M. Maynez Jacinto, A. E. Morales Rocha}
+
+\institute{
+Ingeniería en Sistemas Computacionales\\
+Universidad Autónoma del Carmen\\
+Programación Avanzada\\
+\textbf{Profesor: Jesús Alejandro Flores Hernández}\\
+\email{}
+}
+
+
+\maketitle
+
+\begin{abstract}
+
+La Inteligencia Artificial (IA) se ha convertido en una de las áreas
+más relevantes de las ciencias computacionales debido a su capacidad
+para resolver problemas, analizar información y automatizar diferentes
+actividades. Durante los últimos años, el desarrollo de nuevas técnicas
+de aprendizaje automático y redes neuronales ha permitido construir
+sistemas con aplicaciones cada vez más amplias. El presente artículo
+analiza el estado del arte de la Inteligencia Artificial, considerando
+su evolución histórica, las principales técnicas utilizadas actualmente,
+el desarrollo de modelos de lenguaje, la IA generativa, los sistemas
+multimodales y los agentes inteligentes. Asimismo, se describen algunas
+de sus aplicaciones en sectores como la educación, la salud, la
+industria y el desarrollo de software. Finalmente, se presentan
+limitaciones y retos relacionados con la confiabilidad, privacidad,
+sesgos, seguridad y uso responsable de estas tecnologías.
+
+\keywords{Inteligencia Artificial \and Machine Learning \and Deep Learning
+\and IA Generativa \and Modelos de Lenguaje \and Sistemas Multimodales}
+
+\end{abstract}
+
+
+\section{Introducción}
+
+La Inteligencia Artificial constituye actualmente una de las áreas de
+mayor crecimiento dentro de las ciencias computacionales. Su finalidad
+es desarrollar sistemas capaces de realizar actividades que normalmente
+requieren capacidades asociadas con la inteligencia humana, como
+aprender, reconocer patrones, interpretar información, resolver
+problemas y tomar decisiones \cite{russell2020}.
+
+Uno de los antecedentes más importantes de la IA se encuentra en el
+trabajo de Alan Turing. En 1950, Turing publicó el artículo
+\textit{Computing Machinery and Intelligence}, en el cual planteó la
+posibilidad de evaluar la capacidad de una máquina para presentar un
+comportamiento inteligente mediante lo que posteriormente sería conocido
+como la Prueba de Turing \cite{turing1950}.
+
+En 1956 se llevó a cabo el proyecto de investigación de Dartmouth,
+considerado uno de los acontecimientos fundamentales para el
+establecimiento de la Inteligencia Artificial como campo de estudio.
+Durante este proyecto se plantearon diferentes problemas relacionados
+con el razonamiento, el aprendizaje y la resolución automática de
+problemas \cite{mccarthy2006}.
+
+Desde sus primeros años, la IA ha experimentado importantes cambios.
+Inicialmente predominaban los sistemas basados en reglas y conocimiento
+experto. Posteriormente adquirieron relevancia los algoritmos capaces
+de aprender a partir de datos. Actualmente, el aprendizaje profundo y
+los modelos de gran escala constituyen algunas de las principales líneas
+de investigación y desarrollo.
+
+El crecimiento reciente de la IA ha sido favorecido por el aumento de
+la capacidad de procesamiento, la disponibilidad de grandes cantidades
+de datos y el desarrollo de nuevas arquitecturas neuronales
+\cite{lecun2015}.
+
+
+\section{Evolución de la Inteligencia Artificial}
+
+La evolución de la Inteligencia Artificial puede comprenderse a través
+de diferentes etapas. Durante sus primeras décadas, los investigadores
+buscaron representar el conocimiento mediante símbolos, reglas y
+estructuras lógicas.
+
+Los sistemas expertos representaron uno de los primeros enfoques
+utilizados para resolver problemas especializados. Estos sistemas
+empleaban una base de conocimiento y reglas que permitían obtener
+conclusiones a partir de determinados datos.
+
+Posteriormente, el aprendizaje automático modificó este enfoque al
+permitir que los sistemas identificaran patrones directamente a partir
+de los datos. Esto hizo posible desarrollar aplicaciones capaces de
+adaptarse a diferentes situaciones sin tener que programar manualmente
+cada regla.
+
+El aprendizaje profundo representó otra transformación importante.
+Mediante redes neuronales con múltiples capas, estos sistemas pueden
+aprender representaciones complejas de los datos y resolver tareas
+relacionadas con imágenes, audio y lenguaje \cite{lecun2015}.
+
+Finalmente, la aparición de la arquitectura Transformer en 2017 impulsó
+el desarrollo de modelos capaces de trabajar eficientemente con grandes
+cantidades de información secuencial \cite{vaswani2017}.
+
+
+\section{Principales Técnicas de Inteligencia Artificial}
+
+\subsection{Aprendizaje Automático}
+
+El aprendizaje automático, conocido como \textit{Machine Learning},
+permite desarrollar modelos capaces de identificar patrones dentro de
+los datos y utilizar dichos patrones para realizar predicciones o
+clasificaciones.
+
+Entre los principales enfoques se encuentran:
+
+\begin{itemize}
+
+\item \textbf{Aprendizaje supervisado:} utiliza datos previamente
+etiquetados para entrenar un modelo. Algunas aplicaciones son la
+clasificación de imágenes, detección de correo no deseado y predicción
+de valores.
+
+\item \textbf{Aprendizaje no supervisado:} trabaja con datos sin
+etiquetar y busca encontrar estructuras o agrupaciones dentro de ellos.
+Una aplicación común es la segmentación de información mediante
+algoritmos de agrupamiento.
+
+\item \textbf{Aprendizaje por refuerzo:} permite que un agente aprenda
+mediante la interacción con un entorno. Las acciones realizadas reciben
+recompensas o penalizaciones que permiten mejorar progresivamente el
+comportamiento del sistema.
+
+\end{itemize}
+
+
+\subsection{Aprendizaje Profundo}
+
+El aprendizaje profundo, conocido como \textit{Deep Learning}, utiliza
+redes neuronales artificiales formadas por múltiples capas. Este enfoque
+ha permitido avances importantes en problemas que anteriormente eran
+difíciles de resolver mediante métodos tradicionales.
+
+Las redes neuronales convolucionales, conocidas como CNN, han sido
+utilizadas principalmente para el procesamiento de imágenes. Por otro
+lado, las redes recurrentes fueron empleadas en diferentes problemas
+relacionados con secuencias.
+
+Actualmente, las arquitecturas Transformer poseen un papel fundamental
+en el procesamiento del lenguaje y en otros sistemas de Inteligencia
+Artificial debido al mecanismo de atención introducido en su diseño
+\cite{vaswani2017}.
+
+
+\section{Modelos de Lenguaje de Gran Escala}
+
+Los modelos de lenguaje de gran escala, conocidos como \textit{Large
+Language Models} o LLM, representan uno de los avances más importantes
+de la Inteligencia Artificial moderna.
+
+Estos modelos son entrenados utilizando grandes cantidades de
+información textual y posteriormente pueden utilizarse para realizar
+diferentes tareas relacionadas con el lenguaje.
+
+Uno de los trabajos más representativos fue GPT-3, presentado por Brown
+et al., que mostró la capacidad de los modelos de gran escala para
+resolver diferentes tareas mediante ejemplos incluidos directamente
+en las instrucciones proporcionadas al modelo \cite{brown2020}.
+
+Actualmente, los modelos de lenguaje pueden utilizarse para generar
+texto, responder preguntas, traducir información, resumir documentos,
+apoyar actividades educativas y generar código.
+
+A pesar de sus capacidades, estos modelos pueden producir información
+incorrecta o respuestas que parecen confiables aunque no necesariamente
+sean verdaderas. Por ello, su utilización requiere mecanismos de
+verificación y supervisión humana.
+
+
+\section{Inteligencia Artificial Generativa}
+
+La Inteligencia Artificial generativa es una de las áreas que ha
+experimentado mayor crecimiento durante los últimos años. A diferencia
+de los sistemas tradicionales que se concentran principalmente en
+clasificar o analizar información, los modelos generativos pueden crear
+nuevo contenido.
+
+Entre los tipos de contenido que pueden producirse se encuentran:
+
+\begin{itemize}
+
+\item Texto.
+\item Imágenes.
+\item Audio.
+\item Video.
+\item Código fuente.
+
+\end{itemize}
+
+Los modelos generativos han comenzado a utilizarse en actividades
+creativas, educativas y profesionales. Por ejemplo, pueden ayudar a
+crear borradores de documentos, producir material visual, generar
+ejemplos de programación o asistir en procesos de diseño.
+
+Sin embargo, su utilización también plantea problemas relacionados con
+la propiedad intelectual, la autenticidad del contenido y la generación
+de información falsa.
+
+
+\section{Sistemas Multimodales}
+
+Los sistemas multimodales constituyen otra de las tendencias importantes
+dentro del desarrollo actual de la IA.
+
+Estos sistemas tienen la capacidad de procesar diferentes tipos de
+información. En lugar de limitarse exclusivamente a texto, pueden
+trabajar con imágenes, audio y otros formatos.
+
+Esta característica permite desarrollar aplicaciones con interacciones
+más naturales entre las personas y las computadoras.
+
+Por ejemplo, un sistema multimodal puede recibir una imagen y responder
+preguntas sobre ella mediante lenguaje natural. También puede combinar
+información visual y textual para realizar análisis más completos.
+
+El desarrollo de modelos multimodales representa una línea importante
+de investigación debido a sus posibles aplicaciones en educación,
+medicina, accesibilidad, atención al cliente y desarrollo de software.
+
+
+\section{Aplicaciones de la Inteligencia Artificial}
+
+La IA actualmente se utiliza en numerosos sectores. Algunas de sus
+aplicaciones más relevantes son las siguientes.
+
+\subsection{Educación}
+
+En el ámbito educativo, la IA puede utilizarse para generar materiales
+de aprendizaje, proporcionar asistencia personalizada y adaptar
+determinadas actividades al nivel de cada estudiante.
+
+Los sistemas inteligentes también pueden ayudar a profesores mediante
+la automatización de algunas tareas administrativas y de evaluación.
+
+
+\subsection{Salud}
+
+En el sector sanitario, los algoritmos de IA pueden analizar grandes
+cantidades de información médica y ayudar en la identificación de
+patrones.
+
+También se han desarrollado sistemas destinados al análisis de
+imágenes médicas, investigación de medicamentos y apoyo a determinados
+procesos de diagnóstico.
+
+
+\subsection{Industria}
+
+Dentro de la industria, la IA se utiliza para automatizar procesos,
+detectar anomalías y realizar mantenimiento predictivo.
+
+El análisis de datos provenientes de maquinaria puede ayudar a
+identificar comportamientos anormales antes de que ocurra una falla,
+permitiendo mejorar la planificación del mantenimiento.
+
+
+\subsection{Desarrollo de Software}
+
+La Inteligencia Artificial también ha comenzado a modificar la forma
+en que se desarrolla software.
+
+Los modelos de lenguaje pueden utilizarse para generar fragmentos de
+código, explicar funciones, detectar errores y crear documentación.
+
+Estas herramientas pueden incrementar la productividad de los
+desarrolladores, aunque los resultados generados deben ser revisados
+para garantizar su funcionamiento y seguridad.
+
+
+\section{Agentes Inteligentes}
+
+Los agentes inteligentes representan una línea de desarrollo orientada
+a sistemas capaces de realizar múltiples acciones para alcanzar un
+objetivo.
+
+A diferencia de un modelo que únicamente proporciona una respuesta,
+un agente puede dividir una actividad en diferentes pasos, utilizar
+herramientas y analizar los resultados obtenidos.
+
+El enfoque ReAct propone combinar razonamiento y acciones dentro de un
+mismo proceso, permitiendo que los modelos interactúen con diferentes
+entornos y herramientas \cite{yao2023}.
+
+Los agentes pueden tener aplicaciones en automatización empresarial,
+programación, análisis de información, gestión de documentos y otras
+actividades que requieren la ejecución de varias tareas.
+
+
+\section{Retos de la Inteligencia Artificial}
+
+A pesar del rápido avance de la IA, todavía existen diferentes
+problemas que deben ser considerados.
+
+\subsection{Confiabilidad}
+
+Los modelos de IA pueden generar resultados incorrectos. Este problema
+es especialmente importante cuando las respuestas se utilizan para
+tomar decisiones relevantes.
+
+Por este motivo, la supervisión humana y la verificación de los
+resultados continúan siendo necesarias.
+
+\subsection{Sesgos}
+
+Los modelos pueden aprender patrones presentes en los datos utilizados
+durante su entrenamiento. Si dichos datos contienen sesgos, estos
+pueden reflejarse en las respuestas generadas por el sistema.
+
+La identificación y reducción de estos sesgos constituye uno de los
+retos actuales de la investigación en IA.
+
+\subsection{Privacidad}
+
+El procesamiento de grandes cantidades de información también genera
+preocupaciones relacionadas con la privacidad.
+
+Es necesario establecer mecanismos que permitan proteger información
+personal y controlar la manera en que los datos son utilizados.
+
+\subsection{Seguridad}
+
+Los sistemas de IA pueden utilizarse de manera incorrecta para producir
+información engañosa, automatizar ataques o desarrollar contenido
+malicioso.
+
+Por ello, la seguridad debe considerarse desde las primeras etapas del
+diseño de estos sistemas.
+
+\subsection{Consumo Computacional}
+
+El entrenamiento y funcionamiento de modelos de gran tamaño puede
+requerir cantidades importantes de recursos computacionales y energía.
+
+Una de las líneas actuales de investigación busca desarrollar modelos
+más eficientes que puedan ofrecer buenos resultados utilizando menos
+recursos.
+
+
+\section{Tendencias Futuras}
+
+El desarrollo de la Inteligencia Artificial continúa avanzando hacia
+sistemas más capaces y versátiles.
+
+Entre las principales tendencias se encuentran el crecimiento de los
+modelos multimodales, los agentes inteligentes, los modelos
+especializados y las herramientas capaces de ejecutar tareas de forma
+más autónoma.
+
+También existe un interés creciente en desarrollar sistemas más
+pequeños y eficientes que puedan ejecutarse en dispositivos locales,
+reduciendo la dependencia de grandes infraestructuras.
+
+Otra línea importante consiste en mejorar la seguridad, transparencia
+y confiabilidad de los modelos.
+
+El futuro de la IA no dependerá únicamente de crear sistemas con mayor
+capacidad, sino también de conseguir que puedan utilizarse de forma
+responsable y beneficiosa para la sociedad.
+
+
+\section{Conclusión}
+
+El estado del arte de la Inteligencia Artificial muestra una evolución
+continua desde los primeros sistemas basados en reglas hasta las
+tecnologías actuales basadas en aprendizaje profundo, modelos de
+lenguaje, IA generativa y sistemas multimodales.
+
+El aprendizaje automático permitió que las computadoras pudieran
+identificar patrones directamente a partir de los datos, mientras que
+el aprendizaje profundo incrementó considerablemente las capacidades de
+estos sistemas en áreas como visión artificial y procesamiento del
+lenguaje.
+
+La aparición de los Transformers impulsó una nueva generación de
+modelos de gran escala capaces de trabajar con grandes cantidades de
+información y realizar diferentes tareas.
+
+Actualmente, la IA se encuentra presente en sectores como educación,
+salud, industria y desarrollo de software. Además, los agentes
+inteligentes plantean nuevas posibilidades para automatizar actividades
+que requieren múltiples pasos.
+
+A pesar de estos avances, todavía existen desafíos relacionados con la
+confiabilidad, los sesgos, la privacidad, la seguridad y el consumo
+computacional.
+
+Por lo tanto, el desarrollo de la Inteligencia Artificial debe buscar un
+equilibrio entre innovación tecnológica y responsabilidad. Para los
+profesionales de la Ingeniería en Sistemas Computacionales, comprender
+estas tecnologías resulta fundamental debido a su creciente presencia
+en el desarrollo de aplicaciones y soluciones informáticas.
+
+
+\begin{thebibliography}{10}
+
+\bibitem{russell2020}
+Russell, S., Norvig, P.:
+Artificial Intelligence: A Modern Approach, 4th edn.
+Pearson, Hoboken, NJ (2020).
+
+\bibitem{turing1950}
+Turing, A.M.:
+Computing Machinery and Intelligence.
+Mind \textbf{59}(236), 433--460 (1950).
+\url{https://doi.org/10.1093/mind/LIX.236.433}
+
+\bibitem{mccarthy2006}
+McCarthy, J., Minsky, M., Rochester, N., Shannon, C.:
+A Proposal for the Dartmouth Summer Research Project on
+Artificial Intelligence.
+AI Magazine \textbf{27}(4), 12--14 (2006).
+
+\bibitem{lecun2015}
+LeCun, Y., Bengio, Y., Hinton, G.:
+Deep Learning.
+Nature \textbf{521}, 436--444 (2015).
+\url{https://doi.org/10.1038/nature14539}
+
+\bibitem{vaswani2017}
+Vaswani, A., et al.:
+Attention Is All You Need.
+Advances in Neural Information Processing Systems,
+vol. 30 (2017).
+
+\bibitem{brown2020}
+Brown, T., et al.:
+Language Models are Few-Shot Learners.
+Advances in Neural Information Processing Systems,
+vol. 33, pp. 1877--1901 (2020).
+
+\bibitem{yao2023}
+Yao, S., et al.:
+ReAct: Synergizing Reasoning and Acting in Language Models.
+International Conference on Learning Representations (2023).
+
+\end{thebibliography}
+
+\end{document}
+```
